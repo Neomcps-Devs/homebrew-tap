@@ -45,7 +45,7 @@ GoReleaser. Please do not edit it by hand; changes belong in the tools repositor
 ## Links
 
 - neo: [neomcps.com](https://neomcps.com)
-- Documentation and the API: [neomcps.com](https://neomcps.com)
+- Using the CLI, the SDK and the API: [Connecting apps and agents](https://neomcps.com/docs/connecting-apps-and-agents/)
 - Source, issues and the Node SDK: [Neomcps-Devs/neomcps-tools](https://github.com/Neomcps-Devs/neomcps-tools)
 
 ## License
